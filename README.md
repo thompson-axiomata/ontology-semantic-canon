@@ -1,8 +1,12 @@
-## Catholic Semantic Canon · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Catholic Semantic Canon · Independent study guide
 
 [Explore Catholic Semantic Canon in WebVOWL](https://webvowl.thompsonaxiomata.com/#canon-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/canon/) · [Publisher resource](https://github.com/CatholicOS/ontology-semantic-canon)
 
 commit 935bc5ac8a · CatholicOS. The project’s Turtle source. [Publisher download](https://raw.githubusercontent.com/CatholicOS/ontology-semantic-canon/935bc5ac8acbe005ab1ba7cd8dfe920d81302890/sources/ontology-semantic-canon.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Ontology Semantic Canon architecture: actors and places, norms and records"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/ontology-semantic-canon/"><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology-semantic-canon/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Catholic Semantic Canon, 32 of its best-connected classes"></a></p>
 

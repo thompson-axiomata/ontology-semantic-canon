@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 725" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Ontology Semantic Canon architecture</title>
+<desc id="d">Actors and places: Actor, Geographic location, Forums and venues, Industry and market; Norms and records: Normative concepts, Documents and artifacts, Events, Operational concepts</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Ontology Semantic Canon</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">A broad vocabulary for legal, business and church knowledge</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">14,973 classes · 175 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Actors and places</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Who and where</text>
+<rect x="24" y="459.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="459.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="493.0" font-size="18" fill="#23617a" font-weight="700">Norms and records</text>
+<text x="46.0" y="516.0" font-size="13" fill="#4c5d69" font-weight="400">What binds and what is</text>
+<text x="46.0" y="534.0" font-size="13" fill="#4c5d69" font-weight="400">written</text>
+<path d="M1211.0 479.0L1211.0 345.5Q1211.0 336.5 1211.0 327.5L1211.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1211.0 479.0L1211.0 345.5Q1211.0 336.5 1211.0 327.5L1211.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M827.0 308.0L827.0 384.5Q827.0 393.5 836.0 393.5L1166.0 393.5Q1175.0 393.5 1175.0 384.5L1175.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M827.0 308.0L827.0 384.5Q827.0 393.5 836.0 393.5L1166.0 393.5Q1175.0 393.5 1175.0 384.5L1175.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M479.0 308.0L479.0 441.5Q479.0 450.5 488.0 450.5L1130.0 450.5Q1139.0 450.5 1139.0 441.5L1139.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M479.0 308.0L479.0 441.5Q479.0 450.5 488.0 450.5L1130.0 450.5Q1139.0 450.5 1139.0 441.5L1139.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M755.0 308.0L755.0 356.0Q755.0 365.0 746.0 365.0L460.0 365.0Q451.0 365.0 451.0 374.0L451.0 479.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M755.0 308.0L755.0 356.0Q755.0 365.0 746.0 365.0L460.0 365.0Q451.0 365.0 451.0 374.0L451.0 479.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M863.0 308.0L863.0 356.0Q863.0 365.0 872.0 365.0L1138.0 365.0Q1147.0 365.0 1147.0 374.0L1147.0 479.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M863.0 308.0L863.0 356.0Q863.0 365.0 872.0 365.0L1138.0 365.0Q1147.0 365.0 1147.0 374.0L1147.0 479.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 479.0L799.0 345.5Q799.0 336.5 790.0 336.5L496.0 336.5Q487.0 336.5 487.0 345.5L487.0 479.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 479.0L799.0 345.5Q799.0 336.5 790.0 336.5L496.0 336.5Q487.0 336.5 487.0 345.5L487.0 479.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 308.0L443.0 384.5Q443.0 393.5 452.0 393.5L782.0 393.5Q791.0 393.5 791.0 384.5L791.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 308.0L443.0 384.5Q443.0 393.5 452.0 393.5L782.0 393.5Q791.0 393.5 791.0 384.5L791.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M407.0 479.0L407.0 345.5Q407.0 336.5 407.0 327.5L407.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M407.0 479.0L407.0 345.5Q407.0 336.5 407.0 327.5L407.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1183.0 479.0L1183.0 431.0Q1183.0 422.0 1174.0 422.0L844.0 422.0Q835.0 422.0 835.0 431.0L835.0 479.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1183.0 479.0L1183.0 431.0Q1183.0 422.0 1174.0 422.0L844.0 422.0Q835.0 422.0 835.0 431.0L835.0 479.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1158.2" y="325.5" width="105.7" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1211.0" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">isCurrencyFor</text>
+<rect x="962.0" y="382.5" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1001.0" y="398.0" font-size="13" fill="#8a4315" text-anchor="middle">locatedIn</text>
+<rect x="770.0" y="439.5" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="809.0" y="455.0" font-size="13" fill="#8a4315" text-anchor="middle">locatedIn</text>
+<rect x="577.8" y="354.0" width="50.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="603.0" y="369.5" font-size="13" fill="#8a4315" text-anchor="middle">cited</text>
+<rect x="962.5" y="354.0" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1005.0" y="369.5" font-size="13" fill="#8a4315" text-anchor="middle">isMemberOf</text>
+<rect x="593.6" y="325.5" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="643.0" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">isGovernedBy</text>
+<rect x="567.6" y="382.5" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="617.0" y="398.0" font-size="13" fill="#8a4315" text-anchor="middle">isGovernedBy</text>
+<rect x="364.5" y="325.5" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="407.0" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">wasFiledIn</text>
+<rect x="952.7" y="411.0" width="112.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1009.0" y="426.5" font-size="13" fill="#8a4315" text-anchor="middle">participatedIn</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Actor</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,012</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >Organizational Actor</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >Role</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >Human Actor</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Geographic location</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3,780</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >Europe</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >Asia</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >Africa</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Forums and venues</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,837</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >Dispute Venue</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >Dispute Forum</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Industry and market</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,184</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >Industry</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >Market Segment Attributes</text>
+<rect x="691.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Normative concepts</text>
+<text x="915.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,135</text>
+<text x="703.0" y="533.0" font-size="13.5" fill="#19242d" >Legal Concepts</text>
+<text x="703.0" y="554.0" font-size="13.5" fill="#19242d" >Moral Concepts</text>
+<text x="703.0" y="575.0" font-size="13.5" fill="#19242d" >Ethical Concepts</text>
+<rect x="325.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Documents and artifacts</text>
+<text x="549.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">660</text>
+<text x="337.0" y="533.0" font-size="13.5" fill="#19242d" >Document Types</text>
+<text x="337.0" y="554.0" font-size="13.5" fill="#19242d" >Authority Level</text>
+<text x="337.0" y="575.0" font-size="13.5" fill="#19242d" >Document Components</text>
+<rect x="1423.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Events</text>
+<text x="1647.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">845</text>
+<text x="1435.0" y="533.0" font-size="13.5" fill="#19242d" >Legal Events</text>
+<text x="1435.0" y="554.0" font-size="13.5" fill="#19242d" >Religious Events</text>
+<text x="1435.0" y="575.0" font-size="13.5" fill="#19242d" >Conflict</text>
+<rect x="1057.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Operational concepts</text>
+<text x="1281.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,488</text>
+<text x="1069.0" y="533.0" font-size="13.5" fill="#19242d" >Language</text>
+<text x="1069.0" y="554.0" font-size="13.5" fill="#19242d" >Asset Type</text>
+<text x="1069.0" y="575.0" font-size="13.5" fill="#19242d" >Legal Entity</text>
+<text x="46.0" y="649.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 645.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="649.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="446.0" y="649.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 669.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="697.0" font-size="13" fill="#4c5d69" >Source: ontology-semantic-canon, repository main branch</text>
+<text x="1712.0" y="697.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
