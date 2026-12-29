@@ -1,3 +1,35 @@
+## Catholic Semantic Canon · Independent study guide
+
+[Explore Catholic Semantic Canon in WebVOWL](https://webvowl.thompsonaxiomata.com/#canon-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/canon/) · [Publisher resource](https://github.com/CatholicOS/ontology-semantic-canon)
+
+commit 935bc5ac8a · CatholicOS. The project’s Turtle source. [Publisher download](https://raw.githubusercontent.com/CatholicOS/ontology-semantic-canon/935bc5ac8acbe005ab1ba7cd8dfe920d81302890/sources/ontology-semantic-canon.ttl)
+
+<p align="center"><a href="https://thompson-axiomata.github.io/ontology-semantic-canon/"><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology-semantic-canon/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Catholic Semantic Canon, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/ontology-semantic-canon/) · 14,972 classes, 161 properties |
+| **Persistent IRI** | <https://ontology.catholicos.catholic/> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/canon> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/canon/> |
+| **License** | [Apache-2.0 (repository)](https://github.com/CatholicOS/ontology-semantic-canon/blob/HEAD/LICENSE) |
+
+Relate Scripture, Tradition and the Magisterium by authority and chronology. The current source also carries a large legal and industry taxonomy.
+
+```mermaid
+flowchart LR
+    A["Encyclical"] -->|"interprets"| B["Scripture passage"]
+    B -->|"belongs to"| C["Canon"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This Thompson Axiomata fork follows [CatholicOS/ontology-semantic-canon](https://github.com/CatholicOS/ontology-semantic-canon) at [`935bc5ac8a`](https://github.com/CatholicOS/ontology-semantic-canon/commit/935bc5ac8acbe005ab1ba7cd8dfe920d81302890). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology-semantic-canon/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=ontology-semantic-canon">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=ontology-semantic-canon">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=ontology-semantic-canon">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=ontology-semantic-canon">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=ontology-semantic-canon">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=ontology-semantic-canon">Book a call</a></p>
+
+---
+
 # Catholic Semantic Canon
 
 This repository contains a formal ontology designed to model the hierarchical and relational structure of the Catholic **Deposit of Faith**.
